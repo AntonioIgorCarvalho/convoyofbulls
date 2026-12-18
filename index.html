@@ -73,6 +73,7 @@
       box-shadow: 6px 6px 0 rgba(0,0,0,.45);
       transition: transform .1s, box-shadow .1s;
     }
+    .game + .game { margin-top: 28px; }
     .game img { display: block; width: 100%; height: auto; }
     .game span {
       display: block;
@@ -101,6 +102,15 @@
       transition: transform .1s, background .1s;
     }
     .stores a:hover, .stores a:focus-visible { background: var(--cream); transform: translate(-2px, -2px); }
+    .stores .soon {
+      flex: 1 1 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 8px 12px;
+      border: 3px dashed var(--cream);
+    }
     .stores svg { width: 20px; height: 20px; fill: currentColor; flex: none; }
     .socials {
       display: flex;
@@ -138,7 +148,20 @@
 
     <h2>Games</h2>
     <div class="game">
-      <img src="https://cdn.cloudflare.steamstatic.com/steam/apps/5356450/header.jpg" alt="" onerror="this.remove()">
+      <a href="unleash-the-witch/"><img src="unleash-the-witch/art/cover.png" alt="" width="920" height="430"></a>
+      <span>Unleash the Witch</span>
+      <div class="stores">
+        <!-- Swap for a Steam link when the store page is public -->
+        <div class="soon">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0a12 12 0 0 0-12 11l6.4 2.7a3.4 3.4 0 0 1 2-.6l2.9-4.1v-.1a4.5 4.5 0 1 1 4.5 4.5h-.1l-4.1 3v.2a3.4 3.4 0 0 1-6.7.7L.4 15.5A12 12 0 1 0 12 0ZM7.5 18.2l-1.5-.6a2.5 2.5 0 1 0 1.4-3.4l1.5.6a1.9 1.9 0 1 1-1.4 3.4Zm11.3-9.4a3 3 0 1 0-3 3 3 3 0 0 0 3-3Zm-5.2 0a2.3 2.3 0 1 1 2.3 2.2 2.3 2.3 0 0 1-2.3-2.2Z"/></svg>
+          Coming soon on Steam
+        </div>
+        <a href="unleash-the-witch/">Game page</a>
+        <a href="unleash-the-witch/#press-kit">Press kit</a>
+      </div>
+    </div>
+    <div class="game">
+      <img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5356450/4a585d1fe516d13667b68e33c2b387616bf0f41c/header.jpg" alt="" onerror="this.remove()">
       <span>That Mountain Needs to Fall</span>
       <div class="stores">
         <a href="https://play.google.com/store/apps/details?id=com.antonioigorcarvalho.thatmountainneedstofall" target="_blank" rel="noopener">
@@ -147,7 +170,7 @@
         </a>
         <a href="https://store.steampowered.com/app/5356450/That_Mountain_Needs_to_Fall/" target="_blank" rel="noopener">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0a12 12 0 0 0-12 11l6.4 2.7a3.4 3.4 0 0 1 2-.6l2.9-4.1v-.1a4.5 4.5 0 1 1 4.5 4.5h-.1l-4.1 3v.2a3.4 3.4 0 0 1-6.7.7L.4 15.5A12 12 0 1 0 12 0ZM7.5 18.2l-1.5-.6a2.5 2.5 0 1 0 1.4-3.4l1.5.6a1.9 1.9 0 1 1-1.4 3.4Zm11.3-9.4a3 3 0 1 0-3 3 3 3 0 0 0 3-3Zm-5.2 0a2.3 2.3 0 1 1 2.3 2.2 2.3 2.3 0 0 1-2.3-2.2Z"/></svg>
-          Wishlist on Steam
+          Buy Now on Steam
         </a>
       </div>
     </div>
