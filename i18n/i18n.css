@@ -1,0 +1,34 @@
+/* Language picker, top left of every page */
+body { position: relative; padding-top: 64px !important; }
+.lang { position: absolute; top: 12px; left: 12px; z-index: 10; font-size: 20px; line-height: 1; text-align: left; }
+.lang summary, .lang a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 10px;
+  color: #f4f0e6;
+  text-decoration: none;
+  cursor: pointer;
+}
+.lang summary { background: #0e0e0e; border: 3px solid #f4f0e6; list-style: none; width: max-content; }
+.lang summary::-webkit-details-marker { display: none; }
+.lang summary::after { content: "\25BE"; }
+.lang summary:hover, .lang summary:focus-visible { border-color: #f0a030; outline: none; }
+.lang ul { list-style: none; margin: 4px 0 0; padding: 0; background: #0e0e0e; border: 3px solid #f4f0e6; width: max-content; }
+.lang li { margin: 0; }
+.lang a:hover, .lang a:focus-visible, .lang a[aria-current] { background: #f0a030; color: #0e0e0e; outline: none; }
+.lang svg { width: 27px; height: 18px; flex: none; }
+
+/* VT323 has no Cyrillic, Japanese, Chinese or Korean glyphs */
+html:lang(ru) body { font-family: "Pixelify Sans", monospace; font-size: 20px; }
+html:lang(ja) body { font-family: "VT323", "DotGothic16", sans-serif; font-size: 20px; line-height: 1.6; }
+html:lang(zh) body { font-family: "VT323", "Microsoft YaHei", "PingFang SC", "Noto Sans SC", sans-serif; font-size: 20px; line-height: 1.6; }
+html:lang(ko) body { font-family: "VT323", "Malgun Gothic", "Apple SD Gothic Neo", "Noto Sans KR", sans-serif; font-size: 20px; line-height: 1.6; }
+html:lang(ja) :is(h1, h2, h3) { font-family: "Press Start 2P", "DotGothic16", sans-serif; }
+html:lang(zh) :is(h1, h2, h3) { font-family: "Press Start 2P", "Microsoft YaHei", "PingFang SC", "Noto Sans SC", sans-serif; }
+html:lang(ko) :is(h1, h2, h3) { font-family: "Press Start 2P", "Malgun Gothic", "Apple SD Gothic Neo", "Noto Sans KR", sans-serif; }
+
+/* Long German and Russian words must not push the page wider than a phone */
+h1, h2, h3, dd { overflow-wrap: anywhere; hyphens: auto; }
+/* Korean breaks lines between words, not inside them */
+html:lang(ko) body { word-break: keep-all; }
