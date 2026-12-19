@@ -87,7 +87,7 @@
       justify-content: center;
       padding: 0 14px 14px;
     }
-    .stores a {
+    .stores a, .stores button {
       flex: 1 1 200px;
       display: inline-flex;
       align-items: center;
@@ -97,13 +97,14 @@
       background: var(--gold);
       color: var(--ink);
       text-decoration: none;
+      font: inherit;
       font-size: 22px;
+      cursor: pointer;
       border: 3px solid var(--cream);
       transition: transform .1s, background .1s;
     }
-    .stores a:hover, .stores a:focus-visible { background: var(--cream); transform: translate(-2px, -2px); }
+    .stores a:hover, .stores a:focus-visible, .stores button:hover, .stores button:focus-visible { background: var(--cream); transform: translate(-2px, -2px); }
     .stores a.soon {
-      flex-basis: 100%;
       background: transparent;
       color: var(--cream);
       border-style: dashed;
@@ -166,6 +167,7 @@
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0a12 12 0 0 0-12 11l6.4 2.7a3.4 3.4 0 0 1 2-.6l2.9-4.1v-.1a4.5 4.5 0 1 1 4.5 4.5h-.1l-4.1 3v.2a3.4 3.4 0 0 1-6.7.7L.4 15.5A12 12 0 1 0 12 0ZM7.5 18.2l-1.5-.6a2.5 2.5 0 1 0 1.4-3.4l1.5.6a1.9 1.9 0 1 1-1.4 3.4Zm11.3-9.4a3 3 0 1 0-3 3 3 3 0 0 0 3-3Zm-5.2 0a2.3 2.3 0 1 1 2.3 2.2 2.3 2.3 0 0 1-2.3-2.2Z"/></svg>
           Coming soon on Steam
         </a>
+        <button class="copy" type="button" data-i18n="copy_link" data-i18n-attr="data-copied:copied" data-copied="Copied!" aria-live="polite"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 2h13v15h-4v-2h2V4h-9v2H8zM3 7h13v15H3zm2 2v11h9V9z"/></svg> Copy link</button>
         <a href="unleash-the-witch/" data-i18n="game_page">Game page</a>
         <a href="unleash-the-witch/#press-kit" data-i18n="press_kit">Press kit</a>
       </div>
@@ -207,5 +209,6 @@
   </main>
   <footer>&copy; <span id="y">2026</span> Convoy of Bulls &middot; <a href="privacy/" data-i18n="privacy" style="color: inherit;">Privacy Policy</a></footer>
   <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+  <script src="copy-link.js"></script>
 </body>
 </html>
