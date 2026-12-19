@@ -102,15 +102,13 @@
       transition: transform .1s, background .1s;
     }
     .stores a:hover, .stores a:focus-visible { background: var(--cream); transform: translate(-2px, -2px); }
-    .stores .soon {
-      flex: 1 1 100%;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      padding: 8px 12px;
-      border: 3px dashed var(--cream);
+    .stores a.soon {
+      flex-basis: 100%;
+      background: transparent;
+      color: var(--cream);
+      border-style: dashed;
     }
+    .stores a.soon:hover, .stores a.soon:focus-visible { background: var(--cream); color: var(--ink); }
     .stores svg { width: 20px; height: 20px; fill: currentColor; flex: none; }
     .socials {
       display: flex;
@@ -163,11 +161,11 @@
       <a href="unleash-the-witch/"><img src="unleash-the-witch/art/cover.png" alt="" width="920" height="430"></a>
       <span>Unleash the Witch</span>
       <div class="stores">
-        <!-- Swap for a Steam link when the store page is public -->
-        <div class="soon" data-i18n="soon">
+        <!-- Store page goes public on Dec 23, 2026; then drop class "soon" and change the text -->
+        <a class="soon" href="https://store.steampowered.com/app/5860440/Unleash_the_Witch_Horde_Slayer_Incremental/" target="_blank" rel="noopener" data-i18n="soon">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0a12 12 0 0 0-12 11l6.4 2.7a3.4 3.4 0 0 1 2-.6l2.9-4.1v-.1a4.5 4.5 0 1 1 4.5 4.5h-.1l-4.1 3v.2a3.4 3.4 0 0 1-6.7.7L.4 15.5A12 12 0 1 0 12 0ZM7.5 18.2l-1.5-.6a2.5 2.5 0 1 0 1.4-3.4l1.5.6a1.9 1.9 0 1 1-1.4 3.4Zm11.3-9.4a3 3 0 1 0-3 3 3 3 0 0 0 3-3Zm-5.2 0a2.3 2.3 0 1 1 2.3 2.2 2.3 2.3 0 0 1-2.3-2.2Z"/></svg>
           Coming soon on Steam
-        </div>
+        </a>
         <a href="unleash-the-witch/" data-i18n="game_page">Game page</a>
         <a href="unleash-the-witch/#press-kit" data-i18n="press_kit">Press kit</a>
       </div>
@@ -179,6 +177,10 @@
         <a href="https://play.google.com/store/apps/details?id=com.antonioigorcarvalho.thatmountainneedstofall" data-i18n="google_play" target="_blank" rel="noopener">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.6 1.8 13.8 12 3.6 22.2a1.6 1.6 0 0 1-.6-1.3V3.1c0-.5.2-1 .6-1.3Zm11.3 11.3 2.4 2.4-11.2 6.4 8.8-8.8Zm3.6-4.3 3 1.7c.9.5.9 1.8 0 2.3l-3 1.7-2.6-2.5 2.6-2.5ZM6.1 2.1l11.2 6.4-2.4 2.4-8.8-8.8Z"/></svg>
           Get it on Google Play
+        </a>
+        <a href="https://apps.apple.com/app/that-mountain-needs-to-fall/id6842930555" data-i18n="app_store" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701z"/></svg>
+          Get it on App Store
         </a>
         <a href="https://store.steampowered.com/app/5356450/That_Mountain_Needs_to_Fall/" data-i18n="steam_buy" target="_blank" rel="noopener">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0a12 12 0 0 0-12 11l6.4 2.7a3.4 3.4 0 0 1 2-.6l2.9-4.1v-.1a4.5 4.5 0 1 1 4.5 4.5h-.1l-4.1 3v.2a3.4 3.4 0 0 1-6.7.7L.4 15.5A12 12 0 1 0 12 0ZM7.5 18.2l-1.5-.6a2.5 2.5 0 1 0 1.4-3.4l1.5.6a1.9 1.9 0 1 1-1.4 3.4Zm11.3-9.4a3 3 0 1 0-3 3 3 3 0 0 0 3-3Zm-5.2 0a2.3 2.3 0 1 1 2.3 2.2 2.3 2.3 0 0 1-2.3-2.2Z"/></svg>
